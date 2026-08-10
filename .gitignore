@@ -1,0 +1,91 @@
+# ==========================================
+# FoodExpress Pro - Git Ignore
+# ==========================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ---------- FastAPI / Backend ----------
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- Environment Variables ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Node / React ----------
+node_modules/
+frontend/node_modules/
+
+# Vite
+frontend/dist/
+frontend/.vite/
+dist/
+.vite/
+
+# ---------- Logs ----------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ---------- Testing / Coverage ----------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- IDE / VS Code ----------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- Temporary Files ----------
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ---------- Build / Cache ----------
+.cache/
+.parcel-cache/
+
+# ---------- Secrets / Certificates ----------
+*.pem
+*.key
+*.crt
+
+# ---------- Local Database / Backup ----------
+*.bak
+*.backup
+*.dump
